@@ -83,6 +83,6 @@ const rl = readline.createInterface({
 });
 
 let queue = Promise.resolve();
-rl.on("line", (line) => {
+rl.on("line", (line: string) => {
   queue = queue.then(() => forward(line));
 });
